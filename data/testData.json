@@ -1,0 +1,25 @@
+{
+  "validUser": {
+    "username": "qauser_2026",
+    "password": "SecurePass123!"
+  },
+  "invalidLogins": [
+    { "username": "wrong_user", "password": "wrong_pass", "case": "both fields wrong" },
+    { "username": "qauser_2026", "password": "wrongpass", "case": "correct username, wrong password" },
+    { "username": "", "password": "SecurePass123!", "case": "empty username" }
+  ],
+  "productCategories": ["Phones", "Laptops", "Monitors"],
+  "productsToAddToCart": ["Samsung galaxy s6", "Nokia lumia 1520", "Sony xperia z5"],
+  "checkoutDetails": {
+    "name": "Ali Khan",
+    "country": "Pakistan",
+    "city": "Rawalpindi",
+    "creditCard": "4111111111111111",
+    "month": "12",
+    "year": "2027"
+  },
+  "invalidCheckoutCases": [
+    { "name": "", "country": "Pakistan", "city": "Rawalpindi", "creditCard": "4111111111111111", "month": "12", "year": "2027", "case": "missing name" },
+    { "name": "Ali Khan", "country": "Pakistan", "city": "Rawalpindi", "creditCard": "", "month": "12", "year": "2027", "case": "missing credit card" }
+  ]
+}
